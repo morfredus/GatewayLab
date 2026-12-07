@@ -5,6 +5,12 @@ Format : [Semantic Versioning](https://semver.org/)
 
 ---
 
+## [1.12.2] - 2026-12-07
+
+### Fixed
+
+- CI workflows regenerated: they now run on a push to any branch (dev, feature, merge into main) and on a v* tag whose commit has no successful run yet, and the packages of a release are downloaded from that run, never built locally.
+
 ## [1.12.1] - 2026-11-26
 
 ### Fixed
