@@ -2,11 +2,13 @@
 
 *Read in another language: **English** (this document) · [Français](README.fr.md).*
 
-![Version](https://img.shields.io/badge/version-1.12.2-blue)
+> **Archived.** Gateway Lab is replaced by [LanAtlas](https://github.com/morfredus/LanAtlas), which does the same job (network mapping and inventory) without needing a dedicated ESP32. No further development.
+
+![Version](https://img.shields.io/badge/version-1.12.3-blue)
 ![Platform](https://img.shields.io/badge/platform-ESP32--S3-orange)
 ![Framework](https://img.shields.io/badge/framework-Arduino%20%2F%20PlatformIO-00979D)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Status](https://img.shields.io/badge/status-in%20development-yellow)
+![Status](https://img.shields.io/badge/status-archived-lightgrey)
 
 *Autonomous network inventory and discovery appliance powered by ESP32-S3.*
 

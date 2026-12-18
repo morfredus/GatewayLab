@@ -5,6 +5,12 @@ Format : [Semantic Versioning](https://semver.org/)
 
 ---
 
+## [1.12.3] - 2026-12-18
+
+### Changed
+
+- Project archived: README (en+fr) now points to LanAtlas, its replacement.
+
 ## [1.12.2] - 2026-12-07
 
 ### Fixed
